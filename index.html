@@ -105,7 +105,7 @@
       </div>
       <div class="box has-text-centered highlight">
         <p class="title is-3" style="color:#b02c27;">5.4&times;</p>
-        <p class="subtitle is-6">fewer simulations per new tower (6,468 &rarr; 1,188), damage within ~0.5%</p>
+        <p class="subtitle is-6">fewer simulations per new tower (6,468 &rarr; 1,188), lifetime damage within about 1%</p>
       </div>
       <div class="box has-text-centered highlight">
         <p class="title is-3" style="color:#294366;">582,120</p>
@@ -156,11 +156,13 @@
 
       <div class="box family-card">
         <span class="step">3 &middot; Simulate less</span>
-        <p class="title is-4" style="margin:0.4rem 0 0.9rem;color:#294366;">NeuroFLOAT</p>
-        <p><b>NeuroFLOAT</b> simulates only a physics-selected 3&times;3 subset of the wind-wave plane and lets an AI surrogate reconstruct the omitted sea states for each new tower design.</p>
-        <p class="key" style="color:#b02c27;">5.4&times; fewer simulations</p>
+        <img class="logo" src="figures/logo_neurofloat.png" alt="NeuroFLOAT logo">
+        <p><b>NeuroFLOAT</b> keeps all wind speeds and seeds but simulates only a 3&times;3 subset of the wave states, weighted by probability (Stage 1), and lets an AI surrogate reconstruct the removed simulations (Stage 2) for each new tower design.</p>
+        <p class="key" style="color:#b02c27;">5.4&times; fewer simulations, within about 1%</p>
         <div class="buttons">
-          <span class="button is-small is-rounded is-static">Manuscript under review</span>
+          <a class="button is-small is-rounded is-dark" href="https://joao97ribeiro.github.io/NeuroFLOAT/"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a>
+          <a class="button is-small is-rounded is-dark" href="https://github.com/Joao97ribeiro/NeuroFLOAT"><span class="icon"><i class="fab fa-github"></i></span><span>Code</span></a>
+          <a class="button is-small is-rounded is-dark" href="https://huggingface.co/datasets/DeCoDELab/FLOATBench"><span class="icon"><i class="fas fa-database"></i></span><span>Dataset</span></a>
         </div>
       </div>
 

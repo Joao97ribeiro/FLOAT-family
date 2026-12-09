@@ -16,6 +16,7 @@
     .family-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; }
     .family-card { border-top:5px solid var(--navy); display:flex; flex-direction:column; }
     .family-card.is-ai { border-top-color: var(--red); }
+    .family-card.review-card { grid-column:1 / -1; border-top-color:#7cc0cd; }
     .family-card .logo { height:56px; object-fit:contain; margin:0.25rem 0 0.75rem; }
     .family-card .key { font-size:1.6rem; font-weight:700; line-height:1.15; margin:0.4rem 0 0.2rem; }
     .family-card .buttons { margin-top:auto; padding-top:0.75rem; }
@@ -128,6 +129,17 @@
     </p>
 
     <div class="family-grid">
+      <div class="box family-card review-card">
+        <span class="step">0 &middot; Map the field</span>
+        <p><b>Review</b> (Applied Energy, 2025) maps offshore wind tower design and optimisation, from support types and loads to 32 optimisation studies, and sets the AI roadmap the four projects follow.</p>
+        <p class="key" style="color:#b02c27;">32 studies, 7 AI directions</p>
+        <div class="buttons">
+          <a class="button is-small is-rounded is-dark" href="https://joao97ribeiro.github.io/OWT-Tower-Review/"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a>
+          <a class="button is-small is-rounded is-dark" href="https://joao97ribeiro.github.io/OWT-Tower-Review/#video"><span class="icon"><i class="fas fa-play"></i></span><span>Video</span></a>
+          <a class="button is-small is-rounded is-dark" href="https://doi.org/10.1016/j.apenergy.2025.126294"><span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span></a>
+          <a class="button is-small is-rounded is-dark" href="https://github.com/Joao97ribeiro/OWT-Tower-Review"><span class="icon"><i class="fab fa-github"></i></span><span>Code</span></a>
+        </div>
+      </div>
       <div class="box family-card">
         <span class="step">1 &middot; Design</span>
         <img class="logo" src="figures/logo_float.png" alt="FLOAT logo">
@@ -180,9 +192,6 @@
       </div>
     </div>
 
-    <p class="has-text-centered" style="margin-top:1.5rem;color:#555;">
-      Background and AI roadmap: <a href="https://doi.org/10.1016/j.apenergy.2025.126294">Offshore wind turbine tower design and optimization: A review and AI-driven future directions</a> (Applied Energy, 2025).
-    </p>
   </div>
 </section>
 
